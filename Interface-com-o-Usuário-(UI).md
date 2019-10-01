@@ -4,10 +4,4 @@
 
 ![Telas2](https://i.imgur.com/UGEO5wT.jpg)
 
-### UI "simulados-front-admin"
-
----
-
-### UI "simulados-front-user"
-
----
+<br/>

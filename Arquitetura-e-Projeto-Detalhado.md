@@ -1,4 +1,3 @@
-[Documento de Arquitetura e Projeto Detalhado](files/Documento_de_Arquitetura_e_Projeto_Detalhado.pdf)
 
 ## Arquitetura
 
@@ -13,6 +12,6 @@
 
 ---
 
-## Projeto Detalhado
-
+## Projeto Detalhado  
+[Documento de Arquitetura e Projeto Detalhado](files/Documento_de_Arquitetura_e_Projeto_Detalhado.pdf)  
 ---

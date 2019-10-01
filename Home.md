@@ -1,9 +1,27 @@
-# Bem vindos à Wiki do projeto Simulados!
+# Bem-vindos à Wiki do Projeto Simulados!
 
 O projeto simulados busca prover aos usuários um aplicativo onde eles podem ter acesso a diversos simulados de provas antigas da OAB, além de poderem criar seus próprios simulados ou se utilizarem de simulados gerados automaticamente pelo aplicativo, que são feitos utilizando as perguntas presentes nas diversas provas existentes, podendo assim se preparar para os exames se utilizando de uma ferramenta digital totalmente gratuita.
 
-### Instruções de Instalação:  
+## Instruções de Instalação:
 
+### Instruções para Configurar o Servidor MySQL local  
+***Instalar o XAMPP e ligar o Servidor MySQL:***  
+https://www.apachefriends.org/download.html
+
+***Instalar o MySQLWorkbench e configurar uma nova conexão com o servidor XAMPP:***  
+https://dev.mysql.com/downloads/workbench/
+
+***Entre no diretório da API para verificar as configurações do banco:***  
+Abrir arquivo: simulados-back\app\config\config.json
+
+Garantir que o teu workbench esteja configurado de acordo com as informações contidas no arquivo.  
+Para alterar a senha verifique: Alterar Password  
+
+***Inicie a API e ele irá gerar as tabelas automaticamente se elas ainda não existirem:***  
+$ npm install  
+$ npm start  
+
+Acesse no navegador a página http://localhost:3000 e verifique a mensagem "Welcome Stranger".   
 <br/>
 
 ### Cronograma:

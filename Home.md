@@ -1,7 +1,7 @@
 # Bem-vindos à Wiki do Projeto Simulados!
-
-O projeto simulados busca prover aos usuários um aplicativo onde eles podem ter acesso a diversos simulados de provas antigas da OAB, além de poderem criar seus próprios simulados ou se utilizarem de simulados gerados automaticamente pelo aplicativo, que são feitos utilizando as perguntas presentes nas diversas provas existentes, podendo assim se preparar para os exames se utilizando de uma ferramenta digital totalmente gratuita.
-
+<p align='justify'>
+O projeto simulados busca prover aos usuários um aplicativo onde eles podem ter acesso a diversos simulados de provas antigas da OAB, além de poderem criar seus próprios simulados ou se utilizarem de simulados gerados automaticamente pelo aplicativo, que são feitos utilizando as perguntas presentes nas diversas provas existentes, podendo assim se preparar para os exames com uma ferramenta digital totalmente gratuita.
+</p>
 ## Instruções de Instalação:
 
 ### Instruções para Configurar o Servidor MySQL local  

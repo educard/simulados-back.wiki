@@ -26,8 +26,8 @@ Acesse no navegador a página http://localhost:3000 e verifique a mensagem "Welc
 <br/>
 
 ## Login Administrativo  
-Usuário: admin@simulados.com
-Senha: admin
+***Usuário:*** admin@simulados.com  
+***Senha:*** admin
 
 ### Cronograma:
 [Cronograma](Cronograma)

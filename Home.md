@@ -17,7 +17,9 @@ Abrir arquivo: simulados-back\app\config\config.json
 
 Garantir que o teu workbench esteja configurado de acordo com as informações contidas no arquivo.  
 
-Acesse o servidor MySQL através da nova conexão e execute os scripts .sql presentes no repositório do backend em app/config/db
+Acesse o servidor MySQL através da nova conexão e execute os scripts .sql presentes no repositório do backend em app/config/db  
+
+Feito isto, execute também o script presente em exames-oab/data
 
 ***Execute os comandos dentro de cada repositório, iniciando pelo backend***  
 $ npm install  

@@ -26,6 +26,16 @@ $ npm start
 Acesse no navegador a página http://localhost:3000 e verifique a mensagem "Welcome Stranger".   
 <br/>
 
+*** Testes end-to-end
+No diretório do projeto a ser testado, digite:
+```
+npx cypress open
+```
+Em seguida, basta clicar no spec (cenário) a ser testado.
+
+Documentação: https://docs.cypress.io/guides/overview/why-cypress.html#In-a-nutshell
+
+
 ## Login Administrativo  
 ***Usuário:*** admin@simulados.com  
 ***Senha:*** admin

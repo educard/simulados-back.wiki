@@ -26,7 +26,7 @@ $ npm start
 Acesse no navegador a página http://localhost:3000 e verifique a mensagem "Welcome Stranger".   
 <br/>
 
-***Testes end-to-end
+***Testes end-to-end***
 No diretório do projeto a ser testado, digite:
 ```
 npx cypress open

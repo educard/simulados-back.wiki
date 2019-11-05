@@ -6,10 +6,10 @@ O projeto simulados busca prover aos usuários um aplicativo onde eles podem ter
 ## Instruções de Instalação:
 
 ### Instruções para Configurar o Servidor MySQL local  
-***Instalar o XAMPP e ligar o Servidor MySQL na central de controle do XAMPP:***  
-https://www.apachefriends.org/download.html
+***Instalar o MySQLServer versão 8 e ligar o servidor:***  
+https://dev.mysql.com/downloads/mysql/
 
-***Instalar o MySQLWorkbench e configurar uma nova conexão com o servidor XAMPP que você acabou de ligar:***  
+***Instalar o MySQLWorkbench e configurar uma nova conexão com o servidor que você acabou de ligar:***  
 https://dev.mysql.com/downloads/workbench/
 
 ***Entre no diretório da API para verificar as configurações do banco:***  
@@ -18,8 +18,6 @@ Abrir arquivo: simulados-back\app\config\config.json
 Garantir que o teu workbench esteja configurado de acordo com as informações contidas no arquivo.  
 
 Acesse o servidor MySQL através da nova conexão e execute os scripts .sql presentes no repositório do backend em app/config/db  
-
-Feito isto, execute também o script presente em exames-oab/data
 
 ***Execute os comandos dentro de cada repositório, iniciando pelo backend***  
 $ npm install  
